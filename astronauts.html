@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Astronavtlar — COSMOS V3</title>
+<link rel="stylesheet" href="style.css"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>cosmo</text></svg>"/>
+</head>
+<body>
+<div id="ldr"><div class="ldr-title">COSMOS V3</div><div class="ldr-ring-wrap"><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="rgba(232,0,45,.12)" stroke-width="1.5"/><path d="M50 10 A40 40 0 0 1 90 50" stroke="var(--crim)" stroke-width="2" stroke-linecap="round" class="ldr-spin"/><circle cx="50" cy="50" r="26" stroke="rgba(255,136,0,.2)" stroke-width="1" class="ldr-spin2"/><circle cx="50" cy="10" r="3" fill="var(--crim)" class="ldr-spin"/></svg><div class="ldr-pct">0%</div></div><div class="ldr-track"><div class="ldr-fill"></div></div><div class="ldr-status">YUKLANMOQDA...</div></div>
+<div id="cur"></div><div id="cur-ring"></div>
+<canvas id="stars-c"></canvas>
+<div id="lb"><button id="lb-x">?</button><img id="lb-img" src="" alt=""/><div id="lb-cap"></div></div>
+<div id="prog"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"></div>COSMOS V3</a>
+  <ul class="nav-links">
+    <li><a href="index.html">BOSH SAHIFA</a></li>
+    <li><a href="planets.html">SAYYORALAR</a></li>
+    <li><a href="astronauts.html">ASTRONAVTLAR</a></li>
+    <li><a href="gallery.html">GALEREYA</a></li>
+    <li><a href="contact.html">ALOQA</a></li>
+  </ul>
+  <div class="ham"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="pg">
+
+<!-- HERO -->
+<section style="padding-top:120px;padding-bottom:3rem;position:relative;overflow:hidden;">
+  <div class="npar" style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 70% 50%,rgba(232,0,45,.06),transparent 70%);pointer-events:none;"></div>
+  <div style="max-width:1400px;margin:0 auto;position:relative;z-index:2;">
+    <div class="s-eyebrow sr">????? KOSMIK QAHRAMONLAR</div>
+    <h1 style="font-family:var(--ff-h);font-size:clamp(4rem,9vw,8rem);letter-spacing:2px;line-height:.9;margin-bottom:1.2rem;" class="sr">
+      <span style="display:block;color:var(--crim);text-shadow:var(--glow-r);">ASTRONAVTLAR</span>
+      <span style="display:block;color:#fff;font-weight:300;letter-spacing:8px;font-size:.4em;">KOSMOSNI ZABT ETGANLAR</span>
+    </h1>
+    <p class="s-sub sr">Koinotga qadam qo'ygan 10 ta eng mashhur astronavt - tarihlari, missijalari va rasmlari.</p>
+  </div>
+</section>
+
+<!-- ASTRONAUT GRID — 10 cards -->
+<section style="padding-top:2rem;">
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="ast-grid">
+
+      <!-- 1 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/800px-Neil_Armstrong_pose.jpg'-'Neil Armstrong')">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/600px-Neil_Armstrong_pose.jpg" alt="Neil Armstrong" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">APOLLO 11</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">NEIL ARMSTRONG</div><div class="ast-role">OYGA BIRINCHI QADAM - 1969</div></div>
+        <div class="ast-hover"><div class="ah-title">ARMSTRONG</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>5 avg 1930</span></div><div class="ah-row"><span>Vafot etgan</span><span>25 avg 2012</span></div><div class="ah-row"><span>Missiyalar</span><span>Gemini 8, Apollo 11</span></div><div class="ah-row"><span>Oy yurishi</span><span>2 soat 31 daq</span></div><div class="ah-row"><span>Kosmosda</span><span>8 kun 14 soat</span></div></div></div>
+      </div>
+
+      <!-- 2 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Yuri_Gagarin_%281961%29_-_Restoration.jpg/800px-Yuri_Gagarin_%281961%29_-_Restoration.jpg','Yuri Gagarin')">
+        <img class="ast-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvOAdewD9uqQMUvxxd44dL15yCZ6crKgh6VxXAvp-CueOH837FbsLfLbpia51c6kQkWQms9s8O0-Mqnb8NCYyHjpwrdvCt5wbfvOy-Pw&s=10" alt="Yuri Gagarin" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">VOSTOK 1</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">YURI GAGARIN</div><div class="ast-role">KOSMOSGA BIRINCHI INSON - 1961</div></div>
+        <div class="ast-hover"><div class="ah-title">GAGARIN</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>9 mart 1934</span></div><div class="ah-row"><span>Vafot etgan</span><span>27 mart 1968</span></div><div class="ah-row"><span>Missiya</span><span>Vostok 1</span></div><div class="ah-row"><span>Parvoz vaqti</span><span>108 daqiqa</span></div><div class="ah-row"><span>Balandlik</span><span>327 km</span></div></div></div>
+      </div>
+
+      <!-- 3 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Buzz_Aldrin.jpg/800px-Buzz_Aldrin.jpg'-'Buzz Aldrin')">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Buzz_Aldrin.jpg/600px-Buzz_Aldrin.jpg" alt="Buzz Aldrin" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">APOLLO 11</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">BUZZ ALDRIN</div><div class="ast-role">OYDA 2-QADAM - 1969</div></div>
+        <div class="ast-hover"><div class="ah-title">ALDRIN</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>20 yanv 1930</span></div><div class="ah-row"><span>Missiyalar</span><span>Gemini 12, Apollo 11</span></div><div class="ah-row"><span>Oy yurishi</span><span>7 soat 52 daq</span></div><div class="ah-row"><span>Kosmosda</span><span>12 kun</span></div></div></div>
+      </div>
+
+      <!-- 4 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Valentina_Tereshkova_1969.jpg/800px-Valentina_Tereshkova_1969.jpg'-'Valentina Tereshkova')">
+        <img class="ast-img" src="https://www.studiya-a.ru/wp-content/uploads/2019/10/Tereshkova-936x560.jpg" alt="Valentina Tereshkova" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">VOSTOK 6</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">V. TERESHKOVA</div><div class="ast-role">BIRINCHI AYOL ASTRONAVT - 1963</div></div>
+        <div class="ast-hover"><div class="ah-title">TERESHKOVA</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>6 mart 1937</span></div><div class="ah-row"><span>Missiya</span><span>Vostok 6</span></div><div class="ah-row"><span>Kosmosda</span><span>2.9 kun</span></div><div class="ah-row"><span>Yer atrofini</span><span>48 marta aylanish</span></div></div></div>
+      </div>
+
+      <!-- 5 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Sunita_Williams%2C_Expedition_14_crew_member.jpg/800px-Sunita_Williams%2C_Expedition_14_crew_member.jpg'-'Sunita Williams')">
+        <img class="ast-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMyq1zIGAexlsGwfqNq0oay4gbMuE5chVM4cC043mT6tRmxbZ2zto4uK8UL4XcTaM3d7g8jBD1FHFjwCtY3oIW2FB4cnXrCzDcOhaRjQ&s=10" alt="Sunita Williams" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">XKS</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">SUNITA WILLIAMS</div><div class="ast-role">XKS REKORD ASTRONAVT</div></div>
+        <div class="ast-hover"><div class="ah-title">WILLIAMS</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>19 sentyabr 1965</span></div><div class="ah-row"><span>XKS missijalari</span><span>2 ta</span></div><div class="ah-row"><span>Kosmosda</span><span>322 kun</span></div><div class="ah-row"><span>EVA</span><span>50+ soat</span></div></div></div>
+      </div>
+
+      <!-- 6 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/800px-Elon_Musk_Royal_Society_%28crop2%29.jpg'-'Elon Musk')">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/600px-Elon_Musk_Royal_Society_%28crop2%29.jpg" alt="Elon Musk" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">SPACEX</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">ELON MUSK</div><div class="ast-role">SPACEX ASOSCHISI</div></div>
+        <div class="ast-hover"><div class="ah-title">MUSK</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>28 yanvar 1971</span></div><div class="ah-row"><span>SpaceX</span><span>2002 yil</span></div><div class="ah-row"><span>Falcon 9</span><span>Qayta ishlatiluvchi</span></div><div class="ah-row"><span>Mars rejasi</span><span>2030-yillar</span></div></div></div>
+      </div>
+
+      <!-- 7 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Alan_Shepard.jpg/800px-Alan_Shepard.jpg'-'Alan Shepard')">
+        <img class="ast-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-IRiRtVJYG-RFhmFDUt9jgf5Fr3O7JrQHp-V599N4BF43rcI_XXLru4nfToChQgSTKCs6-hDUs91EzbxZ1CcdxhPf9lKW0gP_7pEsdQ&s=10" alt="Alan Shepard" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">MERCURY / APOLLO</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">ALAN SHEPARD</div><div class="ast-role">AMERIKADAN BIRINCHI - 1961</div></div>
+        <div class="ast-hover"><div class="ah-title">SHEPARD</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>18 noyabr 1923</span></div><div class="ah-row"><span>Mercury 3</span><span>1961 (AQSh birinchi)</span></div><div class="ah-row"><span>Apollo 14</span><span>1971 (Oyda golf)</span></div><div class="ah-row"><span>Kosmosda</span><span>9 kun</span></div></div></div>
+      </div>
+
+      <!-- 8 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/John_Glenn_1998.jpg/800px-John_Glenn_1998.jpg'-'John Glenn')">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/4/48/JohnGlenn.jpg" alt="John Glenn" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">FRIENDSHIP 7</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">JOHN GLENN</div><div class="ast-role">YERNING ATROFINI AYL. - 1962</div></div>
+        <div class="ast-hover"><div class="ah-title">GLENN</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>18 iyul 1921</span></div><div class="ah-row"><span>Friendship 7</span><span>1962 (3 orbita)</span></div><div class="ah-row"><span>STS-95</span><span>1998 (77 yoshda!)</span></div><div class="ah-row"><span>Senator</span><span>24 yil Ohio</span></div></div></div>
+      </div>
+
+      <!-- 9 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Peggy_Whitson_EVA.jpg/800px-Peggy_Whitson_EVA.jpg'-'Peggy Whitson')">
+        <img class="ast-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTVjmUPoEvAegzH4seBIK4R48N4V2JQTd2cHC2yGanQY3ifaSHEkICBK4wNX4uAXOEOoEs5OSvP6i8CCf_1TTUAp3rL7MBGXL52-CI8A&s=10" alt="Peggy Whitson" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">XKS REKORD</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">PEGGY WHITSON</div><div class="ast-role">NASA -ENG KO'P VAQT KOSMOSDA</div></div>
+        <div class="ast-hover"><div class="ah-title">WHITSON</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>9 fevral 1960</span></div><div class="ah-row"><span>Kosmosda</span><span>665 kun (NASA rekord)</span></div><div class="ah-row"><span>EVA</span><span>60+ soat</span></div><div class="ah-row"><span>XKS komandiri</span><span>3 marta</span></div></div></div>
+      </div>
+
+      <!-- 10 -->
+      <div class="ast-card sr" onclick="openLB('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Chris_Hadfield_2011.jpg/800px-Chris_Hadfield_2011.jpg'-'Chris Hadfield')">
+        <img class="ast-img" src="https://images.squarespace-cdn.com/content/v1/5a7dd382d55b416bb5784cba/9eb7e779-fcff-49b7-ad14-9a4c61b06757/CH1.jpeg" alt="Chris Hadfield" onerror="this.style.background='var(--layer)';this.src=''"/>
+        <div class="ast-shade"></div><div class="ast-badge">XKS KOMANDIRI</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">CHRIS HADFIELD</div><div class="ast-role">KANADA - XKS KOMANDIRI</div></div>
+        <div class="ast-hover"><div class="ah-title">HADFIELD</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>29 avgust 1959</span></div><div class="ah-row"><span>XKS komandiri</span><span>2013</span></div><div class="ah-row"><span>Kosmosda</span><span>166 kun</span></div><div class="ah-row"><span>EVA</span><span>14 soat 54 daqiqa</span></div></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BIO TABLE -->
+<section style="background:var(--void);border-top:1px solid rgba(232,0,45,.05);">
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="sh sr"><div class="s-eyebrow">?? STATISTIKA</div><h2 class="s-h2">MISSIYALAR <b>JADVALI</b></h2></div>
+    <div class="tbl-wrap sr">
+      <div class="tr tr-h" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;">
+        <div class="tc h">ISM</div><div class="tc h">MAMLAKAT</div><div class="tc h">MISSIYA</div>
+        <div class="tc h">YIL</div><div class="tc h">KUN</div><div class="tc h">HOLAT</div><div class="tc h">UNVON</div>
+      </div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Neil Armstrong</div><div class="tc"> AQSh</div><div class="tc">Apollo 11</div><div class="tc">1969</div><div class="tc" style="color:var(--crim);">8</div><div class="tc"><span class="tbd bd-rock">Vafot etgan</span></div><div class="tc">Aviator</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Yuri Gagarin</div><div class="tc"> Rossiya</div><div class="tc">Vostok 1</div><div class="tc">1961</div><div class="tc" style="color:var(--crim);">0.07</div><div class="tc"><span class="tbd bd-rock">Vafot etgan</span></div><div class="tc">Pilot</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Buzz Aldrin</div><div class="tc"> AQSh</div><div class="tc">Apollo 11</div><div class="tc">1969</div><div class="tc" style="color:var(--crim);">12</div><div class="tc"><span class="tbd bd-ice">Tirik</span></div><div class="tc">Muhandis</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">V. Tereshkova</div><div class="tc"> Rossiya</div><div class="tc">Vostok 6</div><div class="tc">1963</div><div class="tc" style="color:var(--crim);">2.9</div><div class="tc"><span class="tbd bd-ice">Tirik</span></div><div class="tc">Muhandis</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Sunita Williams</div><div class="tc"> AQSh</div><div class="tc">ISS Exp.</div><div class="tc">2006</div><div class="tc" style="color:var(--crim);">322</div><div class="tc"><span class="tbd bd-ice">Tirik</span></div><div class="tc">Kapitan</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Alan Shepard</div><div class="tc"> AQSh</div><div class="tc">Mercury 3</div><div class="tc">1961</div><div class="tc" style="color:var(--crim);">9</div><div class="tc"><span class="tbd bd-rock">Vafot etgan</span></div><div class="tc">Admiral</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">John Glenn</div><div class="tc"> AQSh</div><div class="tc">Friendship 7</div><div class="tc">1962</div><div class="tc" style="color:var(--crim);">9</div><div class="tc"><span class="tbd bd-rock">Vafot etgan</span></div><div class="tc">Senator</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Peggy Whitson</div><div class="tc"> AQSh</div><div class="tc">ISS Exp.</div><div class="tc">2002</div><div class="tc" style="color:var(--crim);">665</div><div class="tc"><span class="tbd bd-ice">Tirik</span></div><div class="tc">Doktor</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Chris Hadfield</div><div class="tc"> Kanada</div><div class="tc">ISS Komandiri</div><div class="tc">2013</div><div class="tc" style="color:var(--crim);">166</div><div class="tc"><span class="tbd bd-ice">Tirik</span></div><div class="tc">Polkovnik</div></div>
+      <div class="tr tr-d" style="grid-template-columns:1.8fr 1fr 1.2fr 1.2fr 1fr 1.1fr 1.3fr;"><div class="tc nm">Elon Musk</div><div class="tc"> AQSh</div><div class="tc">SpaceX</div><div class="tc">2002+</div><div class="tc">-</div><div class="tc"><span class="tbd bd-ice">Tirik</span></div><div class="tc">CEO</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div><span class="ft-brand-name"> COSMOS V3</span><p class="ft-brand-p">Koinotning 13.8 milyard yillik sirlari haqida O'zbek tilidagi ma'lumot markazi.</p>
+      <div class="ft-channels"><a href="https://instagram.com/cosmos.v3.uz" target="_blank" class="ft-ch"><span class="ft-ch-icon"></span><div class="ft-ch-text"><strong>Instagram</strong><span>@cosmos.v3.uz</span></div></a><a href="https://t.me/cosmos_v3_uz" target="_blank" class="ft-ch"><span class="ft-ch-icon"></span><div class="ft-ch-text"><strong>Telegram</strong><span>@cosmos_v3_uz</span></div></a></div>
+    </div>
+    <div class="ft-col"><div class="ft-col-h">SAHIFALAR</div><ul><li><a href="index.html">Bosh sahifa</a></li><li><a href="planets.html">Sayyoralar</a></li><li><a href="astronauts.html">Astronavtlar</a></li><li><a href="gallery.html">Galereya</a></li><li><a href="contact.html">Aloqa</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">TOP ASTRONAVTLAR</div><ul><li><a href="#">Neil Armstrong</a></li><li><a href="#">Yuri Gagarin</a></li><li><a href="#">Buzz Aldrin</a></li><li><a href="#">V. Tereshkova</a></li><li><a href="#">Peggy Whitson</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">BIZNING KANALLAR</div><ul><li><a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a></li><li><a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a></li><li><a href="#"> YouTube</a></li><li><a href="#"> Twitter/X</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">&copy; 2024 COSMOS V3  <a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a>  <a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a></div>
+</footer>
+</div>
+<div id="btt">^</div><div id="clk"></div><button id="snd"></button>
+<script src="script.js"></script>
+</body>
+</html>

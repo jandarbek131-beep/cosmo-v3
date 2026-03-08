@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Aloqa — COSMOS V3</title>
+<link rel="stylesheet" href="style.css"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>cosmo</text></svg>"/>
+</head>
+<body>
+<div id="ldr"><div class="ldr-title">COSMOS V3</div><div class="ldr-ring-wrap"><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="rgba(232,0,45,.12)" stroke-width="1.5"/><path d="M50 10 A40 40 0 0 1 90 50" stroke="var(--crim)" stroke-width="2" stroke-linecap="round" class="ldr-spin"/><circle cx="50" cy="50" r="26" stroke="rgba(255,136,0,.2)" stroke-width="1" class="ldr-spin2"/><circle cx="50" cy="10" r="3" fill="var(--crim)" class="ldr-spin"/></svg><div class="ldr-pct">0%</div></div><div class="ldr-track"><div class="ldr-fill"></div></div><div class="ldr-status">YUKLANMOQDA...</div></div>
+<div id="cur"></div><div id="cur-ring"></div>
+<canvas id="stars-c"></canvas>
+<div id="lb"><button id="lb-x">?</button><img id="lb-img" src="" alt=""/><div id="lb-cap"></div></div>
+<div id="prog"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"></div>COSMOS V3</a>
+  <ul class="nav-links">
+    <li><a href="index.html">BOSH SAHIFA</a></li>
+    <li><a href="planets.html">SAYYORALAR</a></li>
+    <li><a href="astronauts.html">ASTRONAVTLAR</a></li>
+    <li><a href="gallery.html">GALEREYA</a></li>
+    <li><a href="contact.html">ALOQA</a></li>
+  </ul>
+  <div class="ham"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="pg">
+<section style="padding-top:120px;padding-bottom:3rem;">
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="s-eyebrow sr"> SIGNAL YUBORING</div>
+    <h1 style="font-family:var(--ff-h);font-size:clamp(4rem,9vw,8rem);letter-spacing:2px;line-height:.9;margin-bottom:1.2rem;" class="sr">
+      <span style="display:block;color:var(--crim);text-shadow:var(--glow-r);">ALOQA</span>
+      <span style="display:block;color:#fff;font-weight:300;letter-spacing:8px;font-size:.4em;">SAVOL VA HAMKORLIK</span>
+    </h1>
+    <p class="s-sub sr">Savol, taklif yoki hamkorlik uchun bizga murojaat qiling. Barcha xabarlaringiz qabul qilinadi.</p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="cf-wrap">
+    <!-- LEFT -->
+    <div class="cf-left">
+      <div class="cf-h">ALOQA</div>
+      <p class="cf-p">Quyidagi kanallar orqali biz bilan bog'laning yoki formani to'ldiring.</p>
+      <div class="ci"><div class="ci-l">INSTAGRAM</div><div class="ci-v">@cosmos.v3.uz</div></div>
+      <div class="ci"><div class="ci-l">TELEGRAM</div><div class="ci-v">@cosmos_v3_uz</div></div>
+      <div class="ci"><div class="ci-l">ELEKTRON POCHTA</div><div class="ci-v">info@cosmosv3.uz</div></div>
+      <div class="ci"><div class="ci-l">MANZIL</div><div class="ci-v">Nukus, Qaraqolpoqston</div></div>
+      <div class="ci"><div class="ci-l">ISH VAQTI</div><div class="ci-v">Du-Ju: 09:00-18:00</div></div>
+
+      <!-- Social channels highlight -->
+      <div style="margin-top:2rem;display:flex;flex-direction:column;gap:.7rem;">
+        <a href="https://instagram.com/cosmos.v3.uz" target="_blank" class="ft-ch">
+          <span class="ft-ch-icon"></span>
+          <div class="ft-ch-text"><strong>Instagram</strong><span>@cosmos.v3.uz - har kun yangi kontent</span></div>
+        </a>
+        <a href="https://t.me/cosmos_v3_uz" target="_blank" class="ft-ch">
+          <span class="ft-ch-icon"></span>
+          <div class="ft-ch-text"><strong>Telegram</strong><span>@cosmos_v3_uz - yangiliklar va bilimlar</span></div>
+        </a>
+      </div>
+
+      <div class="radar">
+        <div class="rdr rdr1"></div>
+        <div class="rdr rdr2"></div>
+        <div class="rdr rdr3"></div>
+        <div class="rdr rdr4"></div>
+        <div class="rdr rdr5"></div>
+        <div class="radar-sweep"></div>
+        <div class="radar-center"></div>
+        <div class="rblip rblip1"></div>
+        <div class="rblip rblip2"></div>
+        <div class="rblip rblip3"></div>
+        <div class="radar-txt">SIGNAL QABUL QILINMOQDA</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: FORM -->
+    <div class="cf-right">
+      <div class="sh" style="margin-bottom:2rem;">
+        <div class="s-eyebrow"> XABAR YUBORISH</div>
+        <h2 class="s-h2" style="font-size:2.5rem;">YOZING</h2>
+      </div>
+
+      <form id="cform">
+        <div class="frow">
+          <div class="fg"><label class="flbl">ISM *</label><input class="fi" type="text" placeholder="Ismingiz" required/><div class="fl"></div></div>
+          <div class="fg"><label class="flbl">FAMILIYA</label><input class="fi" type="text" placeholder="Familiyangiz"/><div class="fl"></div></div>
+        </div>
+        <div class="frow">
+          <div class="fg"><label class="flbl">ELEKTRON POCHTA *</label><input class="fi" type="email" placeholder="email@mail.com" required/><div class="fl"></div></div>
+          <div class="fg"><label class="flbl">TELEFON</label><input class="fi" type="tel" placeholder="+998 90 123 45 67"/><div class="fl"></div></div>
+        </div>
+        <div class="fg">
+          <label class="flbl">MAVZU *</label>
+          <select class="fsel" required><option value="">Mavzuni tanlang...</option><option>Savol</option><option>Hamkorlik</option><option>Yangilik taklif qilish</option><option>Xato bildirish</option><option>Boshqa</option></select>
+          <div class="fl"></div>
+        </div>
+        <div class="fg"><label class="flbl">XABAR *</label><textarea class="fta" placeholder="Xabaringizni yozing..." required></textarea><div class="fl"></div></div>
+        <button type="submit" class="fsub">SIGNAL YUBORISH ></button>
+        <div id="fsuc" class="fsuc">  XABARINGIZ MUVAFFAQIYATLI YUBORILDI! TEZDA JAVOB BERAMIZ.</div>
+      </form>
+
+      <!-- FAQ -->
+      <div style="margin-top:3rem;">
+        <div class="s-eyebrow" style="margin-bottom:1.5rem;">- KO'P BERILADIGAN SAVOLLAR</div>
+        <div class="fq"><button class="fq-btn">Sayt bepulmi?<div class="fq-arr"><</div></button><div class="fq-body">Ha, saytimiz to'liq bepul. Hamma ma'lumotlar va rasmlar ochiq ko'rinishda taqdim etiladi.</div></div>
+        <div class="fq"><button class="fq-btn">Ma'lumotlar qancha tez yangilanadi?<div class="fq-arr"><</div></button><div class="fq-body">Sayyoralar va astronavtlar ma'lumotlari doimiy yangilib turiladi. NASA va ESA ma'lumotlariga asoslaniladi.</div></div>
+        <div class="fq"><button class="fq-btn">Telegram kanalga qanday qo'shilaman?<div class="fq-arr"><</div></button><div class="fq-body">@cosmos_v3_uz nomini qidiring yoki sahifamiz pastidagi havolaga bosing. Bepul obuna.</div></div>
+        <div class="fq"><button class="fq-btn">Hamkorlik qilish mumkinmi?<div class="fq-arr"><</div></button><div class="fq-body">Albatta! Yuqoridagi forma orqali "Hamkorlik" mavzusida xabar yuboring. 24 soat ichida javob beramiz.</div></div>
+        <div class="fq"><button class="fq-btn">O'zbek tilida ilm uchun boshqa manbalar<div class="fq-arr"><</div></button><div class="fq-body">Telegram kanalimizda har kuni yangi ma'lumotlar chiqadi. Instagram'da ham foydali kontentlar bor.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-grid">
+    <div><span class="ft-brand-name"> COSMOS V3</span><p class="ft-brand-p">Koinotning 13.8 milyard yillik sirlari haqida O'zbek tilidagi ma'lumot markazi.</p>
+      <div class="ft-channels"><a href="https://instagram.com/cosmos.v3.uz" target="_blank" class="ft-ch"><span class="ft-ch-icon"></span><div class="ft-ch-text"><strong>Instagram</strong><span>@cosmos.v3.uz</span></div></a><a href="https://t.me/cosmos_v3_uz" target="_blank" class="ft-ch"><span class="ft-ch-icon"></span><div class="ft-ch-text"><strong>Telegram</strong><span>@cosmos_v3_uz</span></div></a></div>
+    </div>
+    <div class="ft-col"><div class="ft-col-h">SAHIFALAR</div><ul><li><a href="index.html">Bosh sahifa</a></li><li><a href="planets.html">Sayyoralar</a></li><li><a href="astronauts.html">Astronavtlar</a></li><li><a href="gallery.html">Galereya</a></li><li><a href="contact.html">Aloqa</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">ALOQA</div><ul><li><a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a></li><li><a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a></li><li><a href="mailto:info@cosmosv3.uz"> Email</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">BIZNING KANALLAR</div><ul><li><a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a></li><li><a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a></li><li><a href="#"> YouTube</a></li><li><a href="#"> Twitter/X</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">&copy; 2024 COSMOS V3  <a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a>  <a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a></div>
+</footer>
+</div>
+<div id="btt">^</div><div id="clk"></div><button id="snd"></button>
+<script src="script.js"></script>
+</body>
+</html>

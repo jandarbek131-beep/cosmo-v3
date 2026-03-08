@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>COSMOS V3 — Koinot Ma'lumot Markazi</title>
+<link rel="stylesheet" href="style.css"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>cosmo</text></svg>"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="ldr">
+  <div class="ldr-title">COSMOS V3</div>
+  <div class="ldr-ring-wrap">
+    <svg viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="40" stroke="rgba(232,0,45,.12)" stroke-width="1.5"/>
+      <path d="M50 10 A40 40 0 0 1 90 50" stroke="var(--crim)" stroke-width="2" stroke-linecap="round" class="ldr-spin"/>
+      <circle cx="50" cy="50" r="26" stroke="rgba(255,136,0,.2)" stroke-width="1" class="ldr-spin2"/>
+      <circle cx="50" cy="10" r="3" fill="var(--crim)" class="ldr-spin"/>
+    </svg>
+    <div class="ldr-pct">0%</div>
+  </div>
+  <div class="ldr-track"><div class="ldr-fill"></div></div>
+  <div class="ldr-status">YUKLANMOQDA...</div>
+</div>
+
+<!-- CURSOR -->
+<div id="cur"></div><div id="cur-ring"></div>
+
+<!-- CANVAS -->
+<canvas id="stars-c"></canvas>
+
+<!-- LIGHTBOX -->
+<div id="lb"><button id="lb-x">?</button><img id="lb-img" src="" alt=""/><div id="lb-cap"></div></div>
+
+<!-- PROGRESS -->
+<div id="prog"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="index.html" class="nav-brand">
+    <div class="nav-brand-icon"></div>
+    COSMOS V3
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">BOSH SAHIFA</a></li>
+    <li><a href="planets.html">SAYYORALAR</a></li>
+    <li><a href="astronauts.html">ASTRONAVTLAR</a></li>
+    <li><a href="gallery.html">GALEREYA</a></li>
+    <li><a href="contact.html">ALOQA</a></li>
+  </ul>
+  <div class="ham"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="pg">
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <div class="hero-grid"></div>
+
+  <div class="hero-planet-scene">
+    <div class="hp-glow"></div>
+    <div class="hp-core">
+      <div class="hp-moon hpm1"></div>
+      <div class="hp-moon hpm2"></div>
+    </div>
+    <div class="hp-ring-wrap">
+      <div class="hp-ring hpr1"></div>
+      <div class="hp-ring hpr2"></div>
+      <div class="hp-ring hpr3"></div>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-bar"></div>
+      <div class="hero-eyebrow-blink"></div>
+      KOINOTNI KASHF QILING
+    </div>
+    <h1 class="hero-h1">
+      <span class="h1-a">DEEP</span>
+      <span class="h1-b">SPACE</span>
+      <span class="h1-c">OBSERVATORY</span>
+    </h1>
+    <p class="hero-p">
+      13.8 milyard yillik koinot - sayyoralar, astronavtlar va galaktikalar
+      haqida O'zbek tilidagi eng to'liq ilmiy ma'lumot markazi.
+    </p>
+    <div class="hero-btns">
+      <a href="planets.html" class="btn btn-red">SAYYORALAR ></a>
+      <a href="astronauts.html" class="btn btn-amber">ASTRONAVTLAR</a>
+      <a href="gallery.html" class="btn btn-ghost">GALEREYA</a>
+    </div>
+  </div>
+
+  <div class="hero-data">
+    <div class="hd-row"><span class="hd-k">LAT ›</span><span class="hd-v">41.2995'N</span></div>
+    <div class="hd-row"><span class="hd-k">LON ›</span><span class="hd-v">069.2401'E</span></div>
+    <div class="hd-row"><span class="hd-k">ALT ›</span><span class="hd-v">456M</span></div>
+    <div class="hd-row"><span class="hd-k">STT ›</span><span class="hd-v">ONLINE </span></div>
+  </div>
+</section>
+
+<!-- ====== SEARCH ====== -->
+<div class="srch-section">
+  <div class="npar" style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(232,0,45,.04),transparent 70%);pointer-events:none;"></div>
+  <div style="position:relative;z-index:2;max-width:1400px;margin:0 auto;">
+    <div class="sh sr" style="text-align:center;margin-bottom:2.5rem;">
+      <div class="s-eyebrow" style="justify-content:center;"> QIDIRUV TIZIMI</div>
+      <h2 class="s-h2" style="font-size:clamp(2rem,4vw,3.5rem);">KOINOTNI <b>QIDIRING</b></h2>
+      <p class="s-sub" style="margin:0 auto;text-align:center;">Sayyoralar, astronavtlar izlang - rasmlar bilan</p>
+    </div>
+    <div class="srch-wrap sr" style="max-width:700px;margin:0 auto;">
+      <span class="srch-icon">-</span>
+      <input id="srch-input" class="srch-field" type="text" placeholder="Mars, Gagarin, Saturn, Nebula..."/>
+      <button id="srch-clear" class="srch-clear">?</button>
+      <div class="srch-line"></div>
+      <div id="srch-results" class="srch-results"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== METRICS ====== -->
+<div class="metrics">
+  <div class="met-row">
+    <div class="met sr"><span class="met-val" data-n="8">0</span><span class="met-lbl">Sayyoralar</span></div>
+    <div class="met sr"><span class="met-val" data-n="600" data-s="+">0</span><span class="met-lbl">Astronavtlar</span></div>
+    <div class="met sr"><span class="met-val" data-n="13" data-s=".8 MLD">0</span><span class="met-lbl">Yosh (yil)</span></div>
+    <div class="met sr"><span class="met-val" data-n="5500" data-s="+">0</span><span class="met-lbl">Ekzosayyoralar</span></div>
+    <div class="met sr"><span class="met-val" data-n="299792">0</span><span class="met-lbl">Yorug'lik km/s</span></div>
+  </div>
+</div>
+
+<!-- ====== PLANETS PREVIEW ====== -->
+<section>
+  <div class="npar" style="position:absolute;width:500px;height:350px;background:radial-gradient(ellipse,rgba(232,0,45,.05),transparent 70%);top:0;right:-100px;pointer-events:none;border-radius:50%;filter:blur(60px);"></div>
+  <div style="max-width:1400px;margin:0 auto;position:relative;z-index:2;">
+    <div class="sh sr">
+      <div class="s-eyebrow">? QUYOSH SISTEMASI</div>
+      <h2 class="s-h2">SAYYORALAR <b>DUNYOSI</b></h2>
+      <p class="s-sub">8 ta sayyora — to'liq ma'lumot, kashfiyot tarixi va rasmlar</p>
+    </div>
+    <div class="pg-grid">
+      <div class="pc sr" onclick="location.href='planets.html'">
+        <div class="pc-bg pf-mars"></div><div class="pc-shade"></div>
+        <div class="pc-body"><div class="pc-tag">QOYALI - 4-SAYYORA</div><div class="pc-name">MARS</div><div class="pc-stats"><div class="pc-stat"><strong>6,779 KM</strong><span>DIAMETRI</span></div><div class="pc-stat"><strong>63'C</strong><span>HARORAT</span></div><div class="pc-stat"><strong>2</strong><span>OYLAR</span></div></div></div>
+      </div>
+      <div class="pc sr" onclick="location.href='planets.html'">
+        <div class="pc-bg pf-earth"></div><div class="pc-shade"></div>
+        <div class="pc-body"><div class="pc-tag">QOYALI - 3-SAYYORA</div><div class="pc-name">YER</div><div class="pc-stats"><div class="pc-stat"><strong>12,742 KM</strong><span>DIAMETRI</span></div><div class="pc-stat"><strong>+15'C</strong><span>HARORAT</span></div><div class="pc-stat"><strong>1</strong><span>OYLAR</span></div></div></div>
+      </div>
+      <div class="pc sr" onclick="location.href='planets.html'">
+        <div class="pc-bg pf-jupiter"></div><div class="pc-shade"></div>
+        <div class="pc-body"><div class="pc-tag">GAZ GIGANT - 5-SAYYORA</div><div class="pc-name">YUPITER</div><div class="pc-stats"><div class="pc-stat"><strong>142,984 KM</strong><span>DIAMETRI</span></div><div class="pc-stat"><strong>145'C</strong><span>HARORAT</span></div><div class="pc-stat"><strong>95</strong><span>OYLAR</span></div></div></div>
+      </div>
+      <div class="pc sr" onclick="location.href='planets.html'">
+        <div class="pc-bg pf-saturn"></div><div class="pc-shade"></div>
+        <div class="pc-body"><div class="pc-tag">GAZ GIGANT - 6-SAYYORA</div><div class="pc-name">SATURN</div><div class="pc-stats"><div class="pc-stat"><strong>120,536 KM</strong><span>DIAMETRI</span></div><div class="pc-stat"><strong>178'C</strong><span>HARORAT</span></div><div class="pc-stat"><strong>146</strong><span>OYLAR</span></div></div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;"><a href="planets.html" class="btn btn-amber sr">BARCHA 8 SAYYORA ></a></div>
+  </div>
+</section>
+
+<!-- ====== ASTRONAUTS PREVIEW ====== -->
+<section style="background:var(--void);border-top:1px solid rgba(232,0,45,.05);">
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="sh sr">
+      <div class="s-eyebrow">- QAHRAMONLAR</div>
+      <h2 class="s-h2">KOSMOS <b>QAHRAMONLARI</b></h2>
+      <p class="s-sub">Koinotni zabt etgan 10 ta jasur inson</p>
+    </div>
+    <div class="ast-grid" style="grid-template-columns:repeat(5,1fr);">
+      <div class="ast-card sr" onclick="location.href='astronauts.html'">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/600px-Neil_Armstrong_pose.jpg" alt="Neil Armstrong" onerror="this.src='https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=400'"/>
+        <div class="ast-shade"></div><div class="ast-badge">APOLLO 11</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">NEIL ARMSTRONG</div><div class="ast-role">OYGA BIRINCHI QADAM</div></div>
+        <div class="ast-hover"><div class="ah-title">ARMSTRONG</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>1930</span></div><div class="ah-row"><span>Missiya</span><span>Apollo 11</span></div><div class="ah-row"><span>Oy yurishi</span><span>2.5 soat</span></div></div></div>
+      </div>
+      <div class="ast-card sr" onclick="location.href='astronauts.html'">
+        <img class="ast-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvOAdewD9uqQMUvxxd44dL15yCZ6crKgh6VxXAvp-CueOH837FbsLfLbpia51c6kQkWQms9s8O0-Mqnb8NCYyHjpwrdvCt5wbfvOy-Pw&s=10" alt="Yuri Gagarin" onerror="this.src='https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=400'"/>
+        <div class="ast-shade"></div><div class="ast-badge">VOSTOK 1</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">YURI GAGARIN</div><div class="ast-role">KOSMOSGA BIRINCHI</div></div>
+        <div class="ast-hover"><div class="ah-title">GAGARIN</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>1934</span></div><div class="ah-row"><span>Missiya</span><span>Vostok 1</span></div><div class="ah-row"><span>Parvoz</span><span>108 daqiqa</span></div></div></div>
+      </div>
+      <div class="ast-card sr" onclick="location.href='astronauts.html'">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Buzz_Aldrin.jpg/600px-Buzz_Aldrin.jpg" alt="Buzz Aldrin" onerror="this.src='https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=400'"/>
+        <div class="ast-shade"></div><div class="ast-badge">APOLLO 11</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">BUZZ ALDRIN</div><div class="ast-role">OYDA 2-QADAM</div></div>
+        <div class="ast-hover"><div class="ah-title">ALDRIN</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>1930</span></div><div class="ah-row"><span>Missiya</span><span>Apollo 11</span></div><div class="ah-row"><span>Kosmosda</span><span>12 kun</span></div></div></div>
+      </div>
+      <div class="ast-card sr" onclick="location.href='astronauts.html'">
+        <img class="ast-img" src="data:image/jpeg;base64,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" alt="Valentina Tereshkova" onerror="this.src='https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=400'"/>
+        <div class="ast-shade"></div><div class="ast-badge">VOSTOK 6</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">TERESHKOVA</div><div class="ast-role">BIRINCHI AYOL</div></div>
+        <div class="ast-hover"><div class="ah-title">TERESHKOVA</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>1937</span></div><div class="ah-row"><span>Missiya</span><span>Vostok 6</span></div><div class="ah-row"><span>Kosmosda</span><span>2.9 kun</span></div></div></div>
+      </div>
+      <div class="ast-card sr" onclick="location.href='astronauts.html'">
+        <img class="ast-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/600px-Elon_Musk_Royal_Society_%28crop2%29.jpg" alt="Elon Musk" onerror="this.src='https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=400'"/>
+        <div class="ast-shade"></div><div class="ast-badge">SPACEX</div>
+        <div class="ast-info"><div class="ast-flag">-</div><div class="ast-name">ELON MUSK</div><div class="ast-role">SPACEX ASOSCHISI</div></div>
+        <div class="ast-hover"><div class="ah-title">MUSK</div><div class="ah-rows"><div class="ah-row"><span>Tug'ilgan</span><span>1971</span></div><div class="ah-row"><span>SpaceX</span><span>2002</span></div><div class="ah-row"><span>Mars rejasi</span><span>2030s</span></div></div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;"><a href="astronauts.html" class="btn btn-amber sr">BARCHA 10 ASTRONAVT ></a></div>
+  </div>
+</section>
+
+<!-- ====== GALLERY PREVIEW ====== -->
+<section>
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="sh sr">
+      <div class="s-eyebrow"> KOSMIK ARXIV</div>
+      <h2 class="s-h2">GALEREYA</h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1400','Somon Yo\'li')"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800&q=80" alt="MW"/><div class="gi-ov"><div><div class="gi-label">SOMON YO'LI</div><div class="gi-sub">GALAKTIKA</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200','Yer')"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=80" alt="Earth"/><div class="gi-ov"><div><div class="gi-label">YER</div><div class="gi-sub">ISS DAN</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1200','Nebula')"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=500&q=80" alt="Nebula"/><div class="gi-ov"><div><div class="gi-label">NEBULA</div><div class="gi-sub">HUBBLE</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1614642264762-d0a3b8bf3700?w=1000','Oy')"><img src="https://images.unsplash.com/photo-1614642264762-d0a3b8bf3700?w=400&q=80" alt="Moon"/><div class="gi-ov"><div><div class="gi-label">OY</div><div class="gi-sub">384,400 KM</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400','Yulduzlar')"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Stars"/><div class="gi-ov"><div><div class="gi-label">YULDUZLAR</div><div class="gi-sub">PATAGONIA</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1484589065579-248aad0d8b13?w=1000','Quyosh')"><img src="https://images.unsplash.com/photo-1484589065579-248aad0d8b13?w=500&q=80" alt="Sun"/><div class="gi-ov"><div><div class="gi-label">QUYOSH</div><div class="gi-sub">SOL OBS</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1581822261290-991b38693d1b?w=1400','Aurora')"><img src="https://images.unsplash.com/photo-1581822261290-991b38693d1b?w=500&q=80" alt="Aurora"/><div class="gi-ov"><div><div class="gi-label">AURORA</div><div class="gi-sub">SHIMOLIY YORUG'LIK</div></div></div></div>
+      <div class="gi sr" onclick="openLB('https://images.unsplash.com/photo-1543722530-d2c3201371e7?w=1000','Kosmik Maydon')"><img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?w=500&q=80" alt="Space"/><div class="gi-ov"><div><div class="gi-label">KOSMIK MAYDON</div><div class="gi-sub">JAMES WEBB</div></div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:2rem;"><a href="gallery.html" class="btn btn-amber sr">TO'LIQ GALEREYA ></a></div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer>
+  <div class="ft-grid">
+    <div>
+      <span class="ft-brand-name"> COSMOS V3</span>
+      <p class="ft-brand-p">Koinotning 13.8 milyard yillik sirlari -sayyoralar, astronavtlar va galaktikalar haqida O'zbek tilidagi eng to'liq ma'lumot markazi.</p>
+      <div class="ft-channels">
+        <a href="https://instagram.com/cosmos.v3.uz" target="_blank" class="ft-ch">
+          <span class="ft-ch-icon">-</span>
+          <div class="ft-ch-text"><strong>Instagram</strong><span>@cosmos.v3.uz</span></div>
+        </a>
+        <a href="https://t.me/cosmos_v3_uz" target="_blank" class="ft-ch">
+          <span class="ft-ch-icon">-</span>
+          <div class="ft-ch-text"><strong>Telegram</strong><span>@cosmos_v3_uz</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="ft-col"><div class="ft-col-h">SAHIFALAR</div><ul><li><a href="index.html">Bosh sahifa</a></li><li><a href="planets.html">Sayyoralar</a></li><li><a href="astronauts.html">Astronavtlar</a></li><li><a href="gallery.html">Galereya</a></li><li><a href="contact.html">Aloqa</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">SAYYORALAR</div><ul><li><a href="planets.html">Merkuriy</a></li><li><a href="planets.html">Venera</a></li><li><a href="planets.html">Yer</a></li><li><a href="planets.html">Mars</a></li><li><a href="planets.html">Yupiter</a></li><li><a href="planets.html">Saturn</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">BIZNING KANALLAR</div><ul><li><a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a></li><li><a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a></li><li><a href="#"> YouTube</a></li><li><a href="#"> Twitter/X</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">
+    &copy; 2024 COSMOS V3  BARCHA HUQUQLAR HIMOYALANGAN 
+    <a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a> 
+    <a href="https://t.me/cosmos_v3_uz" target="_blank"> Telegram</a>
+  </div>
+</footer>
+
+</div>
+<div id="btt">^</div><div id="clk"></div><button id="snd">-</button>
+<script src="script.js"></script>
+</body>
+</html>

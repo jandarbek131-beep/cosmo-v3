@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Sayyoralar - COSMOS V3</title>
+<link rel="stylesheet" href="style.css"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>cosmo</text></svg>"/>
+</head>
+<body>
+<div id="ldr"><div class="ldr-title">COSMOS V3</div><div class="ldr-ring-wrap"><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="rgba(232,0,45,.12)" stroke-width="1.5"/><path d="M50 10 A40 40 0 0 1 90 50" stroke="var(--crim)" stroke-width="2" stroke-linecap="round" class="ldr-spin"/><circle cx="50" cy="50" r="26" stroke="rgba(255,136,0,.2)" stroke-width="1" class="ldr-spin2"/><circle cx="50" cy="10" r="3" fill="var(--crim)" class="ldr-spin"/></svg><div class="ldr-pct">0%</div></div><div class="ldr-track"><div class="ldr-fill"></div></div><div class="ldr-status">YUKLANMOQDA...</div></div>
+<div id="cur"></div><div id="cur-ring"></div>
+<canvas id="stars-c"></canvas>
+<div id="lb"><button id="lb-x">-</button><img id="lb-img" src="" alt=""/><div id="lb-cap"></div></div>
+<div id="prog"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"></div>COSMOS V3</a>
+  <ul class="nav-links">
+    <li><a href="index.html">BOSH SAHIFA</a></li>
+    <li><a href="planets.html">SAYYORALAR</a></li>
+    <li><a href="astronauts.html">ASTRONAVTLAR</a></li>
+    <li><a href="gallery.html">GALEREYA</a></li>
+    <li><a href="contact.html">ALOQA</a></li>
+  </ul>
+  <div class="ham"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="pg">
+
+<!-- PAGE HERO -->
+<section style="padding-top:120px;padding-bottom:3rem;position:relative;overflow:hidden;">
+  <div class="npar" style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 30% 50%,rgba(232,0,45,.06),transparent 70%);pointer-events:none;"></div>
+  <div style="max-width:1400px;margin:0 auto;position:relative;z-index:2;">
+    <div class="s-eyebrow sr"> QUYOSH SISTEMASI</div>
+    <h1 style="font-family:var(--ff-h);font-size:clamp(4rem,9vw,8rem);letter-spacing:2px;line-height:.9;margin-bottom:1.2rem;" class="sr">
+      <span style="display:block;color:var(--crim);text-shadow:var(--glow-r);">SAYYORALAR</span>
+      <span style="display:block;color:#fff;font-weight:300;letter-spacing:8px;font-size:.45em;">KATALOGI VA KASHFIYOT TARIXI</span>
+    </h1>
+    <p class="s-sub sr">8 ta sayyora - har birining kashf etilish tarixi, kim topgani va rasmlar bilan.</p>
+  </div>
+</section>
+
+<!-- DATA TABLE -->
+<section style="padding-top:1rem;padding-bottom:3rem;">
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="sh sr"><div class="s-eyebrow"> MA'LUMOT JADVALI</div><h2 class="s-h2">STATISTIKA</h2></div>
+    <div class="tbl-wrap sr">
+      <div class="tr tr-h">
+        <div class="tc h">SAYYORA</div><div class="tc h">TURI</div><div class="tc h">DIAMETRI</div>
+        <div class="tc h">MASOFA (QUYOSHDAN)</div><div class="tc h">ORBIT DAVRI</div>
+        <div class="tc h">OYLAR</div><div class="tc h">HARORAT</div>
+      </div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#b0a0a0;"></div>Merkuriy</div><div class="tc"><span class="tbd bd-rock">Qoyali</span></div><div class="tc"><div class="bw"><span>4,879 km</span><div class="bw-bar" style="width:12px;"></div></div></div><div class="tc">57.9 mln km</div><div class="tc">88 kun</div><div class="tc">0</div><div class="tc">180' / +430'C</div></div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#c47818;"></div>Venera</div><div class="tc"><span class="tbd bd-rock">Qoyali</span></div><div class="tc"><div class="bw"><span>12,104 km</span><div class="bw-bar" style="width:28px;"></div></div></div><div class="tc">108 mln km</div><div class="tc">225 kun</div><div class="tc">0</div><div class="tc">+464'C</div></div>
+      <div class="tr tr-d" style="background:rgba(232,0,45,.025);"><div class="tc nm" style="color:var(--crim);"><div class="pl-dot" style="background:#1565c0;"></div>Yer </div><div class="tc"><span class="tbd bd-rock">Qoyali</span></div><div class="tc"><div class="bw"><span>12,742 km</span><div class="bw-bar" style="width:30px;"></div></div></div><div class="tc">149.6 mln km</div><div class="tc">365 kun</div><div class="tc" style="color:var(--crim);">1</div><div class="tc">89 / +58'C</div></div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#c05020;"></div>Mars</div><div class="tc"><span class="tbd bd-rock">Qoyali</span></div><div class="tc"><div class="bw"><span>6,779 km</span><div class="bw-bar" style="width:16px;"></div></div></div><div class="tc">228 mln km</div><div class="tc">687 kun</div><div class="tc">2</div><div class="tc">143' / +35'C</div></div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#c87040;"></div>Yupiter</div><div class="tc"><span class="tbd bd-gas">Gaz gigant</span></div><div class="tc"><div class="bw"><span>142,984 km</span><div class="bw-bar" style="width:88px;background:linear-gradient(90deg,#c06020,#ff8800);"></div></div></div><div class="tc">778 mln km</div><div class="tc">11.9 yil</div><div class="tc">95</div><div class="tc">145'C</div></div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#b09010;"></div>Saturn</div><div class="tc"><span class="tbd bd-gas">Gaz gigant</span></div><div class="tc"><div class="bw"><span>120,536 km</span><div class="bw-bar" style="width:74px;background:linear-gradient(90deg,#906800,#ffd60a);"></div></div></div><div class="tc">1.43 mlrd km</div><div class="tc">29.5 yil</div><div class="tc">146</div><div class="tc">178'C</div></div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#1090a8;"></div>Uran</div><div class="tc"><span class="tbd bd-ice">Muz gigant</span></div><div class="tc"><div class="bw"><span>51,118 km</span><div class="bw-bar" style="width:38px;background:linear-gradient(90deg,#008898,#00d9e8);"></div></div></div><div class="tc">2.87 mlrd km</div><div class="tc">84 yil</div><div class="tc">28</div><div class="tc">224'C</div></div>
+      <div class="tr tr-d"><div class="tc nm"><div class="pl-dot" style="background:#2040c0;"></div>Neptun</div><div class="tc"><span class="tbd bd-ice">Muz gigant</span></div><div class="tc"><div class="bw"><span>49,528 km</span><div class="bw-bar" style="width:36px;background:linear-gradient(90deg,#1030a0,#6090ff);"></div></div></div><div class="tc">4.50 mlrd km</div><div class="tc">165 yil</div><div class="tc">16</div><div class="tc">218'C</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCOVERY CARDS -->
+<section style="background:var(--void);border-top:1px solid rgba(232,0,45,.05);padding-top:4rem;">
+  <div style="max-width:1400px;margin:0 auto;">
+    <div class="sh sr"><div class="s-eyebrow"> KIM KASHF ETGAN</div><h2 class="s-h2">KASHFIYOT <b>TARIXI</b></h2><p class="s-sub">Har bir sayyorani kim va qachon topgani - rasmlari bilan</p></div>
+
+    <div class="disc-list">
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-mercury"></div><div class="disc-num-badge">01 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N1 - QOYALI</div>
+          <div class="disc-planet-name">MERKURIY</div>
+          <span class="disc-type-badge dtb-rock">QOYALI SAYYORA</span>
+          <p class="disc-desc">Quyosh sistemasining eng kichik va eng tez aylanadigan sayyorasi. Atmosferasi deyarli yo'q. Yuzasi kraterlar bilan to'lgan. Kechasi 180'C, kunduz +430'C ga yetadi.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">QADIMGI ASTRONOMLAR</div>
+          <div class="dwp-date">~3000 YIL AVVAL - MESOPOTAMIYA</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercury_in_true_color.jpg/400px-Mercury_in_true_color.jpg" alt="Mercury" onclick="openLB(this.src,'Merkuriy')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Quyoshga masofa</span><span>57.9 mln km</span></div>
+            <div class="df-row"><span>Orbital davr</span><span>88 kun</span></div>
+            <div class="df-row"><span>Eng katta krater</span><span>Caloris Basin</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-venus"></div><div class="disc-num-badge">02 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N2 - QOYALI</div>
+          <div class="disc-planet-name">VENERA</div>
+          <span class="disc-type-badge dtb-rock">QOYALI SAYYORA</span>
+          <p class="disc-desc">Quyosh sistemasidagi eng issiq sayyora - 464'C! Kuchli issiqxona effekti tufayli Quyoshga yaqinroq Merkuriydan ham issiqroq. Zichligi eng baland atmosferaga ega.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">GALILEO GALILEI</div>
+          <div class="dwp-date">1610 - ITALIYA - TELESKOP ORQALI</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Venus-real_color.jpg/400px-Venus-real_color.jpg" alt="Venus" onclick="openLB(this.src,'Venera')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Harorat</span><span>+464'C</span></div>
+            <div class="df-row"><span>Kun davomiyligi</span><span>243 yer kuni</span></div>
+            <div class="df-row"><span>Orbital davr</span><span>225 kun</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr" style="border-color:rgba(232,0,45,.2);">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-earth"></div><div class="disc-num-badge" style="background:rgba(232,0,45,.2);border-color:var(--crim);">03 / 08 </div></div>
+        <div class="disc-info">
+          <div class="disc-order" style="color:var(--crim);">SAYYORA N3 - BIZNING UY</div>
+          <div class="disc-planet-name">YER</div>
+          <span class="disc-type-badge dtb-rock">QOYALI SAYYORA</span>
+          <p class="disc-desc">Hayot mavjud yagona ma'lum sayyora. Yuzasining 71% suv bilan qoplangan. Biosfera, gidrosfera va atmosfera - tirik organizmlarga mukammal muhit.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Yashash mumkin</div>
+          <div class="dwp-name">8.1 MILLIARD INSON</div>
+          <div class="dwp-date">4.5 MLD YOSH - HAYOT BILAN TO'LA</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/400px-The_Earth_seen_from_Apollo_17.jpg" alt="Earth" onclick="openLB(this.src,'Yer')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Suv yuzasi</span><span>71%</span></div>
+            <div class="df-row"><span>O'rtacha harorat</span><span>+15'C</span></div>
+            <div class="df-row"><span>Bir oyi bor</span><span>Oy - 384,400 km</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-mars"></div><div class="disc-num-badge">04 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N4 - QOYALI</div>
+          <div class="disc-planet-name">MARS</div>
+          <span class="disc-type-badge dtb-rock">QOYALI SAYYORA</span>
+          <p class="disc-desc">Qizil sayyora - temir oksid qoplamasi tufayli qizil ko'rinadi. NASA Curiosity va Perseverance roverlari hali izlanmoqda. Kelajakda inson manzilgohi bo'lishi mumkin.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">GALILEO GALILEI</div>
+          <div class="dwp-date">1610 - ITALIYA</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/400px-OSIRIS_Mars_true_color.jpg" alt="Mars" onclick="openLB(this.src,'Mars')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Olympus Mons</span><span>21.9 km baland</span></div>
+            <div class="df-row"><span>Oylar</span><span>Fobos va Deimos</span></div>
+            <div class="df-row"><span>Kun davomiyligi</span><span>24 soat 37 min</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-jupiter"></div><div class="disc-num-badge">05 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N5 - GAZ GIGANT</div>
+          <div class="disc-planet-name">YUPITER</div>
+          <span class="disc-type-badge dtb-gas">GAZ GIGANT</span>
+          <p class="disc-desc">Quyosh sistemasidagi eng katta sayyora. Buyuk Qizil Dog' - 350+ yil davom etayotgan bo'ron. Qattiq yuzasi yo'q. 95 ta oyi bor - Ganimed Merkuriydan ham katta.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">GALILEO GALILEI</div>
+          <div class="dwp-date">7 YANVAR 1610 - PADUA, ITALIYA</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jupiter%2C_image_taken_by_NASA%27s_Hubble_Space_Telescope%2C_June_2019_-_Edited.jpg/330px-Jupiter%2C_image_taken_by_NASA%27s_Hubble_Space_Telescope%2C_June_2019_-_Edited.jpg.jpg" alt="Jupiter" onclick="openLB(this.src,'Yupiter')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Massa</span><span>318  Yer</span></div>
+            <div class="df-row"><span>Buyuk Dog' hajmi</span><span>2  Yer</span></div>
+            <div class="df-row"><span>Eng katta oyi</span><span>Ganimed</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-saturn"></div><div class="disc-num-badge">06 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N6 - GAZ GIGANT</div>
+          <div class="disc-planet-name">SATURN</div>
+          <span class="disc-type-badge dtb-gas">GAZ GIGANT</span>
+          <p class="disc-desc">Muhsham halqalari bilan quyosh sistemasining eng chiroyli sayyorasi. Halqalar muz va tosh zarrachalaridan. 146 ta oyi bor - Titan qalin atmosferali.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">GALILEO GALILEI</div>
+          <div class="dwp-date">1610 - HALQALAR - 1659 HUYGENS</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saturn_during_Equinox.jpg/400px-Saturn_during_Equinox.jpg" alt="Saturn" onclick="openLB(this.src,'Saturn')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Halqa kengligi</span><span>282,000 km</span></div>
+            <div class="df-row"><span>Halqa qalinligi</span><span>~1 km</span></div>
+            <div class="df-row"><span>Zichligi</span><span>Suvdan ham kam</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-uranus"></div><div class="disc-num-badge">07 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N7 - MUZ GIGANT</div>
+          <div class="disc-planet-name">URAN</div>
+          <span class="disc-type-badge dtb-ice">MUZ GIGANT</span>
+          <p class="disc-desc">O'qi 98 gradus qiyalgan - yon tomonga yotib aylanadi. Shu sababli qutblari ekvatoridan ko'proq quyosh oladi. Muzli metan tufayli ko'k-yashil rang.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">WILLIAM HERSCHEL</div>
+          <div class="dwp-date">13 MART 1781 - BATH, ANGLIYA</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Uranus2.jpg/400px-Uranus2.jpg" alt="Uranus" onclick="openLB(this.src,'Uran')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>O'q qiyaligi</span><span>97.77'</span></div>
+            <div class="df-row"><span>Oylar</span><span>28 ta</span></div>
+            <div class="df-row"><span>Birinchi kashfiyot</span><span>Teleskopda</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disc-item sr">
+        <div class="disc-planet-visual"><div class="disc-planet-bg pf-neptune"></div><div class="disc-num-badge">08 / 08</div></div>
+        <div class="disc-info">
+          <div class="disc-order">SAYYORA N8 - MUZ GIGANT</div>
+          <div class="disc-planet-name">NEPTUN</div>
+          <span class="disc-type-badge dtb-ice">MUZ GIGANT</span>
+          <p class="disc-desc">Quyosh sistemasining eng uzoq va eng shamolchi sayyorasi. Shamol tezligi 2,100 km/soat - Yerdan 9 marta tez! Triton oyi teskari yo'nalishda aylanadi.</p>
+        </div>
+        <div class="disc-who-panel">
+          <div class="dwp-label">Kim kashf etgan</div>
+          <div class="dwp-name">LE VERRIER / J.C. ADAMS</div>
+          <div class="dwp-date">23 SENTYABR 1846 - MATEMATIKA ORQALI</div>
+          <img class="dwp-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg/400px-Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg" alt="Neptune" onclick="openLB(this.src,'Neptun')"/>
+          <div class="dwp-facts">
+            <div class="df-row"><span>Shamol tezligi</span><span>2,100 km/soat</span></div>
+            <div class="df-row"><span>Quyoshdan</span><span>4.5 mlrd km</span></div>
+            <div class="df-row"><span>Orbital davr</span><span>165 yil</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div><span class="ft-brand-name">- COSMOS V3</span><p class="ft-brand-p">Koinotning 13.8 milyard yillik sirlari haqida O'zbek tilidagi ma'lumot markazi.</p>
+      <div class="ft-channels"><a href="https://instagram.com/cosmos.v3.uz" target="_blank" class="ft-ch"><span class="ft-ch-icon"></span><div class="ft-ch-text"><strong>Instagram</strong><span>@cosmos.v3.uz</span></div></a><a href="https://t.me/cosmos_v3_uz" target="_blank" class="ft-ch"><span class="ft-ch-icon"></span><div class="ft-ch-text"><strong>Telegram</strong><span>@cosmos_v3_uz</span></div></a></div>
+    </div>
+    <div class="ft-col"><div class="ft-col-h">SAHIFALAR</div><ul><li><a href="index.html">Bosh sahifa</a></li><li><a href="planets.html">Sayyoralar</a></li><li><a href="astronauts.html">Astronavtlar</a></li><li><a href="gallery.html">Galereya</a></li><li><a href="contact.html">Aloqa</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">SAYYORALAR</div><ul><li><a href="#">Merkuriy</a></li><li><a href="#">Venera</a></li><li><a href="#">Yer</a></li><li><a href="#">Mars</a></li><li><a href="#">Yupiter</a></li><li><a href="#">Saturn</a></li></ul></div>
+    <div class="ft-col"><div class="ft-col-h">BIZNING KANALLAR</div><ul><li><a href="https://instagram.com/cosmos.v3.uz" target="_blank">?? Instagram</a></li><li><a href="https://t.me/cosmos_v3_uz" target="_blank">?? Telegram</a></li><li><a href="#"> YouTube</a></li><li><a href="#"> Twitter/X</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">&copy; 2024 COSMOS V3 <a href="https://instagram.com/cosmos.v3.uz" target="_blank"> Instagram</a> <a href="https://t.me/cosmos_v3_uz" target="_blank">Telegram</a></div>
+</footer>
+</div>
+<div id="btt">^</div><div id="clk"></div><button id="snd"></button>
+<script src="script.js"></script>
+</body>
+</html>
